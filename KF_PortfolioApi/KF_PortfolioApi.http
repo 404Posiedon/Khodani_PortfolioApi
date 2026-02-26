@@ -1,0 +1,6 @@
+@KF_PortfolioApi_HostAddress = http://localhost:5139
+
+GET {{KF_PortfolioApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
